@@ -1,4 +1,14 @@
-# A five-minute Canvas course handoff check
+# Print a Canvas Classic Quiz with a separate answer key
+
+[Watch the 20-second walkthrough and open both Word samples](https://coursereviewdesk.pages.dev/print-canvas-quiz/?utm_source=community&utm_medium=referral&utm_content=github_quiz_copies#quiz-video). No account or course file is needed for the samples.
+
+**Try a two-minute check before printing.** Give a colleague the questions-only copy. Can they spot a clue in the wording or formatting? Then open the instructor copy and compare the correct choice and feedback. Keep that copy private.
+
+To make both copies in CourseReview Desk, open your Canvas Classic Quiz export, select a quiz and download it with **Questions only** checked. Uncheck it and download the same quiz again to include the key and feedback available in the export. Check the result against Canvas, especially diagrams and answer choices.
+
+We make CourseReview Desk. Your first supported Classic Quiz is free with an account and no card. Full-course Word exports cost $19 once.
+
+## A five-minute Canvas course handoff check
 
 If a colleague is taking over your Canvas course, review one module together before working through the rest. Pick a module with a page, an assignment, and a link to a reading. You can run this check in Canvas for free.
 
@@ -19,7 +29,7 @@ For example, a reading link might open for the course author but ask a student t
 
 **To use this with a colleague**, download the [free editable handoff worksheet](https://coursereviewdesk.pages.dev/canvas-course-handoff-checklist/?utm_source=community&utm_medium=referral&utm_campaign=first_five&utm_content=profile_worksheet).
 
-We make CourseReview Desk for instructors who want to review Canvas content in Word. The [free example course and Word sample](https://coursereviewdesk.pages.dev/demo/?example=1&utm_source=community&utm_medium=referral&utm_campaign=first_five&utm_content=profile_demo) show what a reviewer receives. Exporting your own supported course material to Word costs $19 once.
+We make CourseReview Desk for instructors who want to review Canvas content in Word. The [free example course and Word sample](https://coursereviewdesk.pages.dev/demo/?example=1&utm_source=community&utm_medium=referral&utm_campaign=first_five&utm_content=profile_demo) show what a reviewer receives.
 
 ## Find the missing diagram
 
